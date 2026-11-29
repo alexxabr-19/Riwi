@@ -27,12 +27,6 @@
       "id": "Qz0PBu_bjPg"
     },
     {
-      "nombre": "usuario-02",
-      "correo": "usuario2@gmail.com",
-      "edad": 30,
-      "id": "Q6GyCSJabwg"
-    },
-    {
       "nombre": "usuario-03",
       "correo": "usuario3@gmail.com",
       "edad": 19,
@@ -40,18 +34,18 @@
     },
     {
       "nombre": "usuario-04",
+      "correo": "usuario04@gmail.com",
+      "edad": 30,
+      "id": "gKas8p0Tl6Y"
+    },
+    {
+      "nombre": "usuario-04",
       "correo": "usuario4@gmail.com",
       "edad": 25,
-      "id": "gKas8p0Tl6Y"
+      "id": "ZMLWMJvykag"
     }
   ],
   "compañias": [
-    {
-      "nombre": "compañía-01",
-      "sector": "sector-01",
-      "ciudad": "cartagena",
-      "id": "7iwz4o6O-Mo"
-    },
     {
       "nombre": "compañía-02",
       "sector": "sector-02",
@@ -63,26 +57,32 @@
       "sector": "sector-03",
       "ciudad": "medellín",
       "id": "ApGwEJBGOBc"
+    },
+    {
+      "nombre": "compañía-05",
+      "sector": "sector-05",
+      "ciudad": "monteria",
+      "id": "o-uCMM1Spfk"
     }
   ],
   "empleados": [
     {
-      "nombre": "empleado-01",
-      "cargo": "desarrollador",
-      "salario": 2500000,
-      "id": "JFuecKqL5cQ"
-    },
-    {
       "nombre": "empleado-02",
       "cargo": "arquitecto",
-      "salario": 3500000,
+      "salario": 5000000,
       "id": "3E0Uu4LwA0w"
     },
     {
       "nombre": "empleado-03",
       "cargo": "analista",
-      "salario": 2000000,
+      "salario": 3000000,
       "id": "wKObzWQ-bQI"
+    },
+    {
+      "nombre": "empleado-04",
+      "cargo": "UX-UI",
+      "salario": 4000000,
+      "id": "Q7wOX41gJtM"
     }
   ],
   "proveedores": [
@@ -93,43 +93,43 @@
       "id": "Ts2_HglCYNs"
     },
     {
-      "nombre": "proveedor-02",
-      "contacto": 3002992,
-      "ciudad": "barranquilla",
-      "id": "7cADTF8uv4Q"
-    },
-    {
       "nombre": "proveedor-03",
       "contacto": 3002993,
       "ciudad": "medellín",
       "id": "oP9I6ET_v0o"
+    },
+    {
+      "nombre": "proveedor-04",
+      "contacto": 3002994,
+      "ciudad": "bogotá",
+      "id": "FcUkb4iZwZk"
     }
   ],
   "libros": [
     {
       "titulo": "titulo-01",
       "autor": "autor-01",
-      "anio": 2026,
-      "id": "OzBITc2T8tY"
-    },
-    {
-      "titulo": "titulo-02",
-      "autor": "autor-02",
       "anio": 2025,
-      "id": "idmekF8h7OM"
+      "id": "OzBITc2T8tY"
     },
     {
       "titulo": "titulo-03",
       "autor": "autor-03",
       "anio": 2024,
       "id": "2mmAJ-LiR3c"
+    },
+    {
+      "titulo": "titulo-04",
+      "autor": "autor-04",
+      "anio": 2000,
+      "id": "DFQXYqCzqDA"
     }
   ],
   "cursos": [
     {
       "nombre": "nombre-01",
       "duracion": 10,
-      "nivel": 2,
+      "nivel": 3,
       "id": "sNZDH_BkrSw"
     },
     {
@@ -139,10 +139,10 @@
       "id": "ENVRC7w2cEY"
     },
     {
-      "nombre": "nombre-03",
-      "duracion": 30,
-      "nivel": 3,
-      "id": "auYBXW1Tqbc"
+      "nombre": "nombre-05",
+      "duracion": 40,
+      "nivel": 5,
+      "id": "buAN3qHwR_Y"
     }
   ],
   "vehiculos": [
@@ -153,36 +153,37 @@
       "id": "TF2E-AVwcr4"
     },
     {
-      "marca": "marca-02",
-      "modelo": "modelo-02",
-      "placa": "placa-02",
-      "id": "hVOn3D3lOy4"
-    },
-    {
       "marca": "marca-03",
-      "modelo": "modelo-03",
+      "modelo": "modelo-003",
       "placa": "placa-03",
       "id": "ILXLrkkGAQo"
+    },
+    {
+      "marca": "marca-04",
+      "modelo": "modelo-04",
+      "placa": "placa-04",
+      "id": "TbSJunyEd58"
     }
   ],
   "pedidos": [
     {
-      "descripcion": "descripcion-01",
-      "total": 20000,
-      "estado": "en preparación",
-      "id": "xK7ynwaz_hU"
-    },
-    {
       "descripcion": "descripcion-02",
       "total": 30000,
-      "estado": "en preparación",
+      "estado": "terminado",
       "id": "R-Wg9U8GI7g"
     },
     {
       "descripcion": "descripcion-03",
-      "total": 40000,
-      "estado": "en preparación",
+      "total": 50000,
+      "estado": "terminado",
       "id": "lq0ev31riFQ"
+    },
+    {
+      "descripcion": "descripcion-04",
+      "total": 200000,
+      "estado": "terminado",
+      "id": "u_sG0tEJLpA"
     }
-  ]
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
