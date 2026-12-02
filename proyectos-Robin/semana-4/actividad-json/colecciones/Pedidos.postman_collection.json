@@ -1,0 +1,163 @@
+{
+	"info": {
+		"_postman_id": "10b27309-e569-47e5-bab8-3a7c17fc3970",
+		"name": "Pedidos",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "31836430"
+	},
+	"item": [
+		{
+			"name": "ListarRegistros",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{URL_PED}}",
+					"host": [
+						"{{URL_PED}}"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "BuscarPorID",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{URL_PED}}/xK7ynwaz_hU",
+					"host": [
+						"{{URL_PED}}"
+					],
+					"path": [
+						"xK7ynwaz_hU"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "CrearRegistro",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"descripcion\": \"descripcion-04\",\n    \"total\": 200000,\n    \"estado\": \"terminado\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{URL_PED}}",
+					"host": [
+						"{{URL_PED}}"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Reemplazar",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n        \"descripcion\": \"descripcion-03\",\r\n        \"total\": 50000,\r\n        \"estado\": \"terminado\"\r\n    }",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{URL_PED}}/lq0ev31riFQ",
+					"host": [
+						"{{URL_PED}}"
+					],
+					"path": [
+						"lq0ev31riFQ"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "ActualizarParcial",
+			"request": {
+				"method": "PATCH",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n      \"estado\": \"terminado\"\r\n    }",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{URL_PED}}/R-Wg9U8GI7g",
+					"host": [
+						"{{URL_PED}}"
+					],
+					"path": [
+						"R-Wg9U8GI7g"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Eliminar",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "{{URL_PED}}/xK7ynwaz_hU",
+					"host": [
+						"{{URL_PED}}"
+					],
+					"path": [
+						"xK7ynwaz_hU"
+					]
+				}
+			},
+			"response": []
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "URL_PED",
+			"value": ""
+		}
+	]
+}

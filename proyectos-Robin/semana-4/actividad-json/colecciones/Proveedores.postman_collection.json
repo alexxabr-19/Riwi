@@ -1,0 +1,172 @@
+{
+	"info": {
+		"_postman_id": "6b10ba07-ce52-45de-a96a-be871d74ce0b",
+		"name": "Proveedores",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "31836430"
+	},
+	"item": [
+		{
+			"name": "ListarRegistros",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{URL_PROV}}",
+					"host": [
+						"{{URL_PROV}}"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "BuscarPorID",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{URL_PROV}}/Ts2_HglCYNs",
+					"host": [
+						"{{URL_PROV}}"
+					],
+					"path": [
+						"Ts2_HglCYNs"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "CrearRegistro",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": " {\n        \"nombre\": \"proveedor-04\",\n        \"contacto\": 3002994,\n        \"ciudad\": \"medellín\"\n    }",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{URL_PROV}}",
+					"host": [
+						"{{URL_PROV}}"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Reemplazar",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": " {\r\n        \"nombre\": \"proveedor-04\",\r\n        \"contacto\": 3002994,\r\n        \"ciudad\": \"bogotá\"\r\n    }",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{URL_PROV}}/FcUkb4iZwZk",
+					"host": [
+						"{{URL_PROV}}"
+					],
+					"path": [
+						"FcUkb4iZwZk"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "ActualizarParcial",
+			"request": {
+				"method": "PATCH",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n        \"ciudad\": \"montelíbano\"\r\n    }",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{URL_PROV}}/7cADTF8uv4Q",
+					"host": [
+						"{{URL_PROV}}"
+					],
+					"path": [
+						"7cADTF8uv4Q"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Eliminar",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n        \"ciudad\": \"montelíbano\"\r\n    }",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{URL_PROV}}/7cADTF8uv4Q",
+					"host": [
+						"{{URL_PROV}}"
+					],
+					"path": [
+						"7cADTF8uv4Q"
+					]
+				}
+			},
+			"response": []
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "URL_PROV",
+			"value": ""
+		}
+	]
+}

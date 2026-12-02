@@ -1,0 +1,154 @@
+{
+	"info": {
+		"_postman_id": "034e0d9f-7c94-4749-80a0-c45208b57285",
+		"name": "Clientes",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "31836430"
+	},
+	"item": [
+		{
+			"name": "ListarRegistros",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/productos",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"productos"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "BuscarPorID",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/productos/AbCiRjptr5E",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"productos",
+						"AbCiRjptr5E"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "CrearRegistro",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n            \"nombre\": \"producto-04\",\n            \"precio\": 50000,\n            \"stock\": 20\n        }",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/productos",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"productos"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Reemplazar",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n      \"nombre\": \"producto-05\",\n      \"precio\": 60000,\n      \"stock\": 10\n    }"
+				},
+				"url": {
+					"raw": "http://localhost:3000/productos/9lvq366gbHY",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"productos",
+						"9lvq366gbHY"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "ActualizarParcial",
+			"request": {
+				"method": "PATCH",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "    {\n      \"nombre\": \"producto-06\",\n      \"precio\": 60000,\n      \"stock\": 10\n    }",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/productos/9lvq366gbHY",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"productos",
+						"9lvq366gbHY"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Eliminar",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "    {\n      \"nombre\": \"producto-06\",\n      \"precio\": 60000,\n      \"stock\": 10\n    }"
+				},
+				"url": {
+					"raw": "http://localhost:3000/productos/9lvq366gbHY",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"productos",
+						"9lvq366gbHY"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

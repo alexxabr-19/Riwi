@@ -1,0 +1,163 @@
+{
+	"info": {
+		"_postman_id": "28e2fcc7-37e0-4410-9f1f-67bb28c5c7a9",
+		"name": "Libros",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "31836430"
+	},
+	"item": [
+		{
+			"name": "ListarRegistros",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{URL_LIBRO}}",
+					"host": [
+						"{{URL_LIBRO}}"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "BuscarPorID",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{URL_LIBRO}}/OzBITc2T8tY",
+					"host": [
+						"{{URL_LIBRO}}"
+					],
+					"path": [
+						"OzBITc2T8tY"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "CrearRegistro",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n      \"titulo\": \"titulo-04\",\n      \"autor\": \"autor-04\",\n      \"anio\": 2025\n    }",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{URL_LIBRO}}",
+					"host": [
+						"{{URL_LIBRO}}"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Reemplazar",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"titulo\": \"titulo-04\",\r\n    \"autor\": \"autor-04\",\r\n    \"anio\": 2000,\r\n    \"id\": \"DFQXYqCzqDA\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{URL_LIBRO}}/DFQXYqCzqDA",
+					"host": [
+						"{{URL_LIBRO}}"
+					],
+					"path": [
+						"DFQXYqCzqDA"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "ActualizarParcial",
+			"request": {
+				"method": "PATCH",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n      \"anio\": 2025\r\n    }",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{URL_LIBRO}}/OzBITc2T8tY",
+					"host": [
+						"{{URL_LIBRO}}"
+					],
+					"path": [
+						"OzBITc2T8tY"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Eliminar",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "{{URL_LIBRO}}/idmekF8h7OM",
+					"host": [
+						"{{URL_LIBRO}}"
+					],
+					"path": [
+						"idmekF8h7OM"
+					]
+				}
+			},
+			"response": []
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "URL_LIBRO",
+			"value": ""
+		}
+	]
+}

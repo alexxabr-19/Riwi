@@ -1,0 +1,172 @@
+{
+	"info": {
+		"_postman_id": "62cb7aa6-1d70-46b5-8e02-cb0b96ec4237",
+		"name": "Vehículos",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "31836430"
+	},
+	"item": [
+		{
+			"name": "ListarRegistros",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{URL_VEHI}}",
+					"host": [
+						"{{URL_VEHI}}"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "BuscarPorID",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{URL_VEHI}}/hVOn3D3lOy4",
+					"host": [
+						"{{URL_VEHI}}"
+					],
+					"path": [
+						"hVOn3D3lOy4"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "CrearRegistro",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"marca\": \"marca-03\",\n    \"modelo\": \"modelo-03\",\n    \"placa\": \"placa-03\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{URL_VEHI}}",
+					"host": [
+						"{{URL_VEHI}}"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Reemplazar",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"marca\": \"marca-04\",\n    \"modelo\": \"modelo-04\",\n    \"placa\": \"placa-04\"\n}",
+					"options": {
+						"raw": {
+							"language": "text"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{URL_VEHI}}/TbSJunyEd58",
+					"host": [
+						"{{URL_VEHI}}"
+					],
+					"path": [
+						"TbSJunyEd58"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "ActualizarParcial",
+			"request": {
+				"method": "PATCH",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "    {\n      \"modelo\": \"modelo-003\"\n    }",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{URL_VEHI}}/ILXLrkkGAQo",
+					"host": [
+						"{{URL_VEHI}}"
+					],
+					"path": [
+						"ILXLrkkGAQo"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Eliminar",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "    {\n      \"nombre\": \"producto-06\",\n      \"precio\": 60000,\n      \"stock\": 10\n    }",
+					"options": {
+						"raw": {
+							"language": "text"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{URL_VEHI}}/hVOn3D3lOy4",
+					"host": [
+						"{{URL_VEHI}}"
+					],
+					"path": [
+						"hVOn3D3lOy4"
+					]
+				}
+			},
+			"response": []
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "URL_VEHI",
+			"value": ""
+		}
+	]
+}

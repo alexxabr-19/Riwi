@@ -1,0 +1,163 @@
+{
+	"info": {
+		"_postman_id": "ea247506-bc80-43dd-ac3c-760c161848cd",
+		"name": "Cursos",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "31836430"
+	},
+	"item": [
+		{
+			"name": "ListarRegistros",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{URL_CURSO}}",
+					"host": [
+						"{{URL_CURSO}}"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "BuscarPorID",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{URL_CURSO}}/auYBXW1Tqbc",
+					"host": [
+						"{{URL_CURSO}}"
+					],
+					"path": [
+						"auYBXW1Tqbc"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "CrearRegistro",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n      \"nombre\": \"nombre-04\",\n      \"duracion\": 20,\n      \"nivel\": 4\n    }",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{URL_CURSO}}",
+					"host": [
+						"{{URL_CURSO}}"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Reemplazar",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"nombre\": \"nombre-05\",\r\n    \"duracion\": 40,\r\n    \"nivel\": 5\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{URL_CURSO}}/buAN3qHwR_Y",
+					"host": [
+						"{{URL_CURSO}}"
+					],
+					"path": [
+						"buAN3qHwR_Y"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "ActualizarParcial",
+			"request": {
+				"method": "PATCH",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": " {\r\n      \"nivel\": 3\r\n    }",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{URL_CURSO}}/sNZDH_BkrSw",
+					"host": [
+						"{{URL_CURSO}}"
+					],
+					"path": [
+						"sNZDH_BkrSw"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Eliminar",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "{{URL_CURSO}}/auYBXW1Tqbc",
+					"host": [
+						"{{URL_CURSO}}"
+					],
+					"path": [
+						"auYBXW1Tqbc"
+					]
+				}
+			},
+			"response": []
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "URL_CURSO",
+			"value": ""
+		}
+	]
+}
