@@ -4,42 +4,47 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ejercicio 13</title>
+    <title>Ejercicio 14</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
     <link rel="stylesheet" href="./css/estilos.css">
 </head>
 
 <body class="bg-light">
-    <h1 class="text-center mt-4 mb-3 text-dark"> Imágenes </h1>
+    <h1 class="text-center mt-4 mb-3 text-dark"> PRESUPUESTO </h1>
     <div class="container border border-3 rounded p-3 w-20 mx-auto">
-        <div class="text-center">
-            <h2>imagen</h2>
-            <img src="./img/gato.jpeg" alt="gato animado" style="width: 20rem;" id="grande">
-        </div>
-        <div class="row mt-5">
-            <div class="col-md-4">
-                <div class="img-fluid">
-                    <img src="./img/gato1.jpg" class="card-img-top imagen" id="imagen1" alt="..." style="width: 15rem;">
-                </div>
+        <form id="formGastos">
+            <div class="mb-3">
+                <label for="presupuesto" class="form-label">Presupuesto inicial</label>
+                <input type="number" class="form-control" id="presupuesto" aria-describedby="emailHelp" min="0"
+                    required>
             </div>
-            <div class="col-md-4">
-                <div class="img-fluid">
-                    <img src="./img/gato2.jpg" class="card-img-top imagen" id="imagen2" alt="..." style="width: 15rem;">
-                </div>
+            <div class="mb-3">
+                <label for="nombreGasto" class="form-label">Nombre del gasto</label>
+                <input type="text" class="form-control" id="nombreGasto" required>
             </div>
-            <div class="col-md-4">
-                <div class="img-fluid">
-                    <img src="./img/gato3.jpeg" class="card-img-top imagen" id="imagen3" alt="..." style="width: 15rem;">
-                </div>
+            <div class="mb-3">
+                <label for="valorGasto" class="form-label">Valor del gasto</label>
+                <input type="number" class="form-control" id="valorGasto" min="0" required>
             </div>
-        </div>
+            <button type="submit" class="btn btn-primary"> Calcular </button>
+        </form>
+
+        <section class="mt-4">
+            <h2 class="h5">Resumen</h2>
+            <p>Presupuesto inicial: $<span id="presupuestoInicial">0</span></p>
+            <p>Total gastado: $<span id="totalGastado">0</span></p>
+            <p>Dinero restante: $<span id="dineroRestante">0</span></p>
+            <p id="mensajePresupuesto"></p>
+
+            <ul id="listaGastos"></ul>
+        </section>
     </div>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
         crossorigin="anonymous"></script>
-    <script src="./js/app2.js"></script>
+    <script src="./js/app.js"></script>
 </body>
 
 </html>
